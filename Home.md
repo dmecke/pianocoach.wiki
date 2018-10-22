@@ -16,6 +16,14 @@ Here is an overview of the features that matter the most to me and which app sup
 | adjust speed                      |      no       |  3 steps  |     yes     |
 | auto adjust speed                 |      no       |    no     |     yes     |
 | colored notes                     |      no       |    no     |     yes     |
+| background music / vocals         |      no       |    no     |     yes     |
+| select parts of the song          |      no       |    yes    |     yes     |
+| display keyboard                  |      no       |    yes    |     yes     |
+| **songs**                         |               |           |             |
+| own song library                  |   very few    |    many   |     few     |
+| import songs                      |      no       |    no     |     no      |
+| filter by difficulty              |      no       |  5 levels |  12 levels  |
+| play preview                      |      no       |    yes    |     no      |
 | **rating**                        |               |           |             |
 | personal highscore                |      yes      |    no     |     no      |
 | online highscore                  |      no       |    no     |     yes     |
